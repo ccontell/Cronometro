@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cronômetro Profissional</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Cronômetro</h1>
+        
+        <div class="stopwatch-card">
+            <div class="display">
+                <div class="time-group">
+                    <span id="hour" class="time-unit">00</span>
+                    <span class="time-label">Horas</span>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-group">
+                    <span id="minute" class="time-unit">00</span>
+                    <span class="time-label">Minutos</span>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-group">
+                    <span id="second" class="time-unit">00</span>
+                    <span class="time-label">Segundos</span>
+                </div>
+                <span class="separator">.</span>
+                <div class="time-group">
+                    <span id="millisecond" class="time-unit milliseconds">000</span>
+                    <span class="time-label">Milésimos</span>
+                </div>
+            </div>
+
+            <form name="form_main" class="controls">
+                <button class="btn btn-start" type="button" name="start">
+                    <span>▶</span> Iniciar
+                </button>
+                <button class="btn btn-pause" type="button" name="pause">
+                    <span>⏸</span> Pausar
+                </button>
+                <button class="btn btn-reset" type="button" name="reset">
+                    <span>⟲</span> Reiniciar
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>   
+</body>
+</html>
